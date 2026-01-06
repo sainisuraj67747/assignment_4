@@ -1,0 +1,16 @@
+text = input("enter file content")
+file = open("output.txt","w")
+file.write(text + "\n")
+file.close()
+
+print("output successfully written to output text file")
+append_txt = input("enter additional text to input")
+file = open("output.txt","a")
+file.write(append_txt +"\n")
+file.close()
+print("output successfully written to output text file")
+print("final content of output txt file")
+file = open("output.txt","rt")
+for i in file:
+    print(i)
+file.close()

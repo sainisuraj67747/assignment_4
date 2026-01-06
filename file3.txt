@@ -1,0 +1,2 @@
+this file is over written using 'w' mode in python . 
+have a nice day!
